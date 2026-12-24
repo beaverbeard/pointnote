@@ -4,6 +4,10 @@
 
 Скилл для создания презентаций, разбора готовых слайдов и подготовки выступлений. В основе методика курса «Искусство презентации идей». PointNote связывает тезис каждого слайда с изображением, доказательством и репликой спикера.
 
+## In English
+
+An AI agent skill for creating presentations, reviewing slides, and preparing speaker notes. Turn a brief into a clear story, design slides that support it, and rehearse the talk. The detailed guides and examples are in Russian.
+
 ## Тексты для презентации
 
 Если хотите написать текст слайдов и заметок спикера, проверить факты и вычитать формулировки, используйте комплект скиллов [Редколлегия](https://github.com/beaverbeard/redkollegiya).

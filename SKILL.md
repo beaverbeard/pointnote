@@ -1,6 +1,6 @@
 ---
 name: pointnote
-description: "Создавай, перестраивай и разбирай презентации. Связывай цель, сюжет, композицию, графики и речь. Используй для подготовки слайдов, замечаний к готовой презентации и заметок спикера с таймингом."
+description: "Создавай, перестраивай и разбирай презентации. Связывай цель, сюжет, композицию, графики и речь. Используй для подготовки слайдов, замечаний к готовой презентации и заметок спикера с таймингом. An AI agent skill for creating presentations, reviewing slides, and preparing speaker notes. Turn a brief into a clear story, design slides that support it, and rehearse the talk."
 ---
 # PointNote
 
