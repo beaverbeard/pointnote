@@ -1,12 +1,10 @@
 # PointNote
 
+Русский · [English](README.en.md)
+
 ![PointNote: знак из двух слайдов и название скилла](assets/pointnote-cover.jpg)
 
 Скилл для создания презентаций, разбора готовых слайдов и подготовки выступлений. В основе методика курса «Искусство презентации идей». PointNote связывает тезис каждого слайда с изображением, доказательством и репликой спикера.
-
-## In English
-
-An AI agent skill for creating presentations, reviewing slides, and preparing speaker notes. Turn a brief into a clear story, design slides that support it, and rehearse the talk. The detailed guides and examples are in Russian.
 
 ## Тексты для презентации
 
