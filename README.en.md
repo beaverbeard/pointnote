@@ -24,6 +24,8 @@ Output formats depend on the agent's tools. If someone will edit the slides, ask
 
 You can also ask for a dedicated [spacing and alignment review (Russian)](references/spacing-audit.md). PointNote compares margins, alignment, and gaps across similar slide layouts and points out what to fix.
 
+Slides are built without running headers, footers, slide numbers, or decorative edge bands by default. Ask for these elements if you want them.
+
 ## Examples
 
 ### Night bus: before and after
