@@ -6,6 +6,10 @@
 
 PointNote is an AI agent skill for creating presentations, reviewing slides, and preparing talks. It draws on the course *The Art of Presenting Ideas*. It helps you connect each slide's main point to its visuals, evidence, and what the speaker says.
 
+## Presentation design
+
+PointNote helps you develop a visual direction and test it on an opening slide, an evidence slide, and a dense content slide. Its 22-point checklist helps you review the rendered deck for generic layouts, readability problems, misleading data, and image artifacts. [Examples](references/design-example.md) · [Visual review checklist (Russian)](references/design-stoplist.md).
+
 ## Writing your presentation
 
 For help drafting slide copy and speaker notes, checking facts, and polishing the wording, use [Redkollegiya](https://github.com/beaverbeard/redkollegiya), a set of editorial skills for Russian-language writing.
