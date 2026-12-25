@@ -28,6 +28,8 @@ Slides are built without running headers, footers, slide numbers, or decorative 
 
 ## Examples
 
+In each pair, the original slide on the left has a running header, a slide number, and a footer. The PointNote revision on the right leaves the edges clear. The “Before” and “After” labels sit outside the slides.
+
 ### Night bus: before and after
 
 ![Before: the decision slide is split into separate zones. After: a transit line connects the conditions.](assets/night-bus-before-after.jpg)
