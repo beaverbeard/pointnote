@@ -4,7 +4,7 @@
 
 ![PointNote wordmark next to two overlapping slide cards](assets/pointnote-cover.jpg)
 
-PointNote is an AI agent skill for building presentations. Give it a brief, a draft, or an existing deck. It helps shape the story, find a visual direction, build the slides, and review the exported result. It draws on the course *The Art of Presenting Ideas*.
+PointNote is an AI agent skill for presentations. It helps shape a story from a brief, redesign existing slides from a visual reference, and prepare speaker notes. Its built-in, Megatext-inspired editing pass helps write specific headlines and captions, preserve facts, and decide what belongs on the slide or in the talk. PointNote draws on the course *The Art of Presenting Ideas*.
 
 ## What you can ask for
 
