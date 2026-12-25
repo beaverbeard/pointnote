@@ -4,28 +4,58 @@
 
 ![PointNote wordmark next to two overlapping slide cards](assets/pointnote-cover.jpg)
 
-PointNote is an AI agent skill for creating presentations, reviewing slides, and preparing talks. It draws on the course *The Art of Presenting Ideas*. It helps you connect each slide's main point to its visuals, evidence, and what the speaker says.
+PointNote is an AI agent skill for building presentations. Give it a brief, a draft, or an existing deck. It helps shape the story, find a visual direction, build the slides, and review the exported result. It draws on the course *The Art of Presenting Ideas*.
 
-## Presentation design
+## What you can ask for
 
-PointNote helps you develop a visual direction and test it on an opening slide, an evidence slide, and a dense content slide. Its 22-point checklist helps you review the rendered deck for generic layouts, readability problems, misleading data, and image artifacts. [Examples](references/design-example.md) · [Visual review checklist (Russian)](references/design-stoplist.md).
+| Task | What you get |
+|---|---|
+| Build a deck from a brief | A sequence in which each slide has a clear job, followed by a visual direction and a file you can present if the agent supports your requested format. |
+| Review or revise an existing deck | Feedback tied to specific slides, with an explanation and a practical fix. Ask for revisions to get an updated file. |
+| Prepare a talk | Speaker notes, transitions, estimated timing, and questions for rehearsal. |
 
-## Writing your presentation
+## How PointNote approaches design
 
-For help drafting slide copy and speaker notes, checking facts, and polishing the wording, use [Redkollegiya](https://github.com/beaverbeard/redkollegiya), a set of editorial skills for Russian-language writing.
+1. Find a visual idea in the subject and source material. When you provide a brand guide or references, PointNote takes their typography, color, and composition into account.
+2. Try the direction on several slide types, such as a title slide, a chart, and a dense decision slide. Each tests a different part of the design.
+3. Build the deck and review the actual export with the [22-point visual checklist](references/design-stoplist.md). It covers generic layouts, weak grouping, unreadable text, misleading data, and image artifacts.
+
+Output formats depend on the agent's tools. If someone will edit the slides, ask for PPTX and specify which elements need to remain editable. For presenting or reading, you can ask for PDF or HTML.
+
+## Examples
+
+### Night bus: before and after
+
+![Before: the decision slide is split into separate zones. After: a transit line connects the conditions.](assets/night-bus-before-after.jpg)
+
+Both versions present the same pilot. On the left, the oversized number, conditions, and takeaway compete for attention. On the right, the duration moves into the heading, while a transit line connects the route, departure time, and success measure. The opening slide uses the same visual device. [Three-slide sequence](assets/night-bus-a.jpg)
+
+### Photo archive: an editable PowerPoint deck
+
+![Three slides: title, a problem with finding photos, and a pilot for indexing them](assets/archive-editable.jpg)
+
+The deck shows where a photo search breaks down and proposes a small pilot. Text and rules remain editable PowerPoint objects. A PDF export revealed unwanted shadows from the editor theme, which were fixed in the source before exporting again. [Design notes for both examples](references/design-example.md)
+
+## Slide copy and speaker notes
+
+For Russian-language writing, use [Megatext](https://github.com/beaverbeard/megatext) to turn notes into a talk, edit slide copy, or check facts. PointNote helps map that material to slides and connect it to what the speaker says.
 
 ## Getting started
 
-Download `pointnote.zip` from [Releases](https://github.com/beaverbeard/pointnote/releases). Extract the `pointnote` folder into your personal skills directory. For BB, use `~/.bb/skills/pointnote`. For Codex, use `~/.codex/skills/pointnote`. Start a new conversation and mention PointNote in your request.
+1. Download `pointnote.zip` from [Releases](https://github.com/beaverbeard/pointnote/releases).
+2. Extract the `pointnote` folder into your personal skills directory. For BB, use `~/.bb/skills/pointnote`. For Codex, use `~/.codex/skills/pointnote`.
+3. Start a new conversation and mention PointNote in your request.
 
-- **Create.** “Use PointNote to build a presentation from this brief.” Check that the slides lead toward the intended decision and that you can present from the exported file.
-- **Review.** “Use PointNote to review these slides. Tell me what to change and why.” Look for feedback tied to specific slides, with practical fixes.
-- **Rehearse.** “Use PointNote to prepare speaker notes for a seven-minute talk based on these slides.” Check that the notes help you speak, keep time, and move between slides.
+**Create.** “Use PointNote to build an editable seven-slide deck from this brief for project leads. Show where we are now and what decision we need. Review the exported PDF.”
 
-Try it with a non-confidential brief or use the [worked example](references/worked-example.md). The detailed guides and examples are currently in Russian.
+**Review.** “Use PointNote to review this conference deck. Give me the slide number, what makes it hard to read from the back of the room, and what you'd change.”
+
+**Rehearse.** “Use PointNote to prepare notes for a seven-minute talk. Show me how to move between sections and what to cut if I run short on time.”
+
+You can start with the [worked example](references/worked-example.md). The detailed guides and examples are currently in Russian.
 
 ## Feedback
 
-[Open an issue](https://github.com/beaverbeard/pointnote/issues/new) with your request, the app you used, what you expected, and what happened. If the problem is on a particular slide, include an anonymized example you can share publicly.
+[Open an issue](https://github.com/beaverbeard/pointnote/issues/new) with the agent you used, your request, and what you had to fix. If the problem is on a particular slide, include an anonymized example you can share publicly.
 
 [Skill instructions and reference guides](SKILL.md)
