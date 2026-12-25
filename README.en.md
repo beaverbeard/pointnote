@@ -107,3 +107,7 @@ You can start with the [worked example](references/worked-example.md). The detai
 [Open an issue](https://github.com/beaverbeard/pointnote/issues/new) with the agent you used, your request, and what you had to fix. If the problem is on a particular slide, include an anonymized example you can share publicly.
 
 [Skill instructions and reference guides](SKILL.md)
+
+## License
+
+The project is licensed under the [MIT License](LICENSE). See the [third-party notice](NOTICE.md) for photographs used in the examples.

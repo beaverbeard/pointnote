@@ -1,5 +1,6 @@
 ---
 name: pointnote
+license: MIT
 description: "Создавай и перерабатывай презентации, оформляй слайды по утверждённому тексту и визуальным референсам, разбирай готовые материалы и готовь выступления. Связывай сюжет, визуальную идею, данные и речь. Редактируй экранный текст и проверяй итоговый экспорт по стоплисту. An AI agent skill for creating, redesigning from approved content and visual references, reviewing, and rehearsing presentations. Develop a visual direction, test it on real slides, and catch visual clichés, misleading graphics, and export issues."
 ---
 # PointNote
