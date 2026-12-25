@@ -82,7 +82,9 @@ The mockups show what catches the eye first. In the revised label, the product n
 
 ## Slide copy and speaker notes
 
-For Russian-language writing, use [Megatext](https://github.com/beaverbeard/megatext) to turn notes into a talk, edit slide copy, or check facts. PointNote helps map that material to slides and connect it to what the speaker says.
+PointNote now includes a [slide copy editing pass inspired by Megatext (Russian)](references/slide-copy.md). It helps write specific headlines, cut repetition, decide what belongs on screen or in speaker notes, and preserve numbers, sources, and caveats.
+
+For deeper Russian-language editing, voice work, or a dedicated fact-check, you can also use [Megatext](https://github.com/beaverbeard/megatext). PointNote handles the basic slide copy pass on its own.
 
 ## Getting started
 
