@@ -30,11 +30,23 @@ Output formats depend on the agent's tools. If someone will edit the slides, ask
 
 Both versions present the same pilot. On the left, the oversized number, conditions, and takeaway compete for attention. On the right, the duration moves into the heading, while a transit line connects the route, departure time, and success measure. The opening slide uses the same visual device. [Three-slide sequence](assets/night-bus-a.jpg)
 
-### Photo archive: an editable PowerPoint deck
+### School crossing
 
-![Three slides: title, a problem with finding photos, and a pilot for indexing them](assets/archive-editable.jpg)
+![Before: three text cards. After: a diagram shows where the fence blocks the view of the crossing.](assets/school-crossing-before-after.jpg)
 
-The deck shows where a photo search breaks down and proposes a small pilot. Text and rules remain editable PowerPoint objects. A PDF export revealed unwanted shadows from the editor theme, which were fixed in the source before exporting again. [Design notes for both examples](references/design-example.md)
+The diagram shows where the fence interrupts the sightline. It makes clear what to check on site after moving the fence.
+
+### Queue before a screening
+
+![Before: two cards list finish times. After: two bars on the same timeline show the deadline.](assets/venue-queue-before-after.jpg)
+
+The deadline is visible on the shared timeline. In the example calculation, one check-in desk finishes five minutes after the screening starts. Two desks finish five minutes before it starts.
+
+### Sauce label
+
+![Before: label requirements listed as text. After: two mockups side by side show the new reading order.](assets/sauce-label-before-after.jpg)
+
+The mockups show what catches the eye first. In the revised label, the product name is larger than the brand name, with the flavor and weight below it. [Design notes (Russian)](references/design-example.md).
 
 ## Slide copy and speaker notes
 
