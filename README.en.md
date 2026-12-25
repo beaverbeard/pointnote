@@ -22,6 +22,8 @@ PointNote is an AI agent skill for building presentations. Give it a brief, a dr
 
 Output formats depend on the agent's tools. If someone will edit the slides, ask for PPTX and specify which elements need to remain editable. For presenting or reading, you can ask for PDF or HTML.
 
+You can also ask for a dedicated [spacing and alignment review (Russian)](references/spacing-audit.md). PointNote compares margins, alignment, and gaps across similar slide layouts and points out what to fix.
+
 ## Examples
 
 ### Night bus: before and after
