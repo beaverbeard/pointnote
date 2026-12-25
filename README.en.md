@@ -12,9 +12,14 @@ PointNote is an AI agent skill for building presentations. Give it a brief, a dr
 |---|---|
 | Build a deck from a brief | A sequence in which each slide has a clear job, followed by a visual direction and a file you can present if the agent supports your requested format. |
 | Review or revise an existing deck | Feedback tied to specific slides, with an explanation and a practical fix. Ask for revisions to get an updated file. |
+| Design slides from approved content | Visual prototypes and a redesigned deck that preserves approved copy, data, and slide order. [Design-only mode (Russian)](references/design-only.md) |
 | Prepare a talk | Speaker notes, transitions, estimated timing, and questions for rehearsal. |
 
 ## How PointNote approaches design
+
+PointNote works best when you give it a visual reference. The easiest way to get started is to search for [presentation design on Pinterest](https://www.pinterest.com/search/pins/?q=presentation%20design) and attach one or two screenshots you like. If a particular detail appeals to you, name it. It could be the scale of the headings, the grid, the palette, or the way the photos are used.
+
+> Use PointNote to redesign these slides with the attached reference. Use its typography, composition, and approach to photography. Preserve the copy, facts, and slide order. Test the direction on the title slide and the densest slide, then build the full deck.
 
 1. Find a visual idea in the subject and source material. When you provide a brand guide or references, PointNote takes their typography, color, and composition into account.
 2. Try the direction on several slide types, such as a title slide, a chart, and a dense decision slide. Each tests a different part of the design.
@@ -28,27 +33,48 @@ Slides are built without running headers, footers, slide numbers, or decorative 
 
 ## Examples
 
+### One deck, three references
+
+We started with a plain four-slide presentation about Rodion Skryabin. After approving the content, we gave PointNote three visual references and asked for a separate treatment based on each one.
+
+![Four covers with the same text: a plain slide, blue paper collage, red-and-black typography, and a mountain scene at dusk.](assets/reference-design-covers.jpg)
+
+1. [Baseline](assets/reference-design-1.jpg) with running headers, footers, and slide numbers.
+2. [Blue collage](assets/reference-design-2.jpg) with torn paper and black-and-white photography.
+3. [Red-and-black typography](assets/reference-design-3.jpg) with oversized condensed headlines.
+4. [Storybook photography](assets/reference-design-4.jpg) with dusk landscapes and arched photographs.
+
+Each link shows all four slides. [Design notes and photo credits (Russian)](references/reference-design-example.md).
+
+### Design from approved content
+
+PointNote tests two visual directions on the title slide, an evidence slide, and the most demanding slide. It then applies the chosen direction across the deck.
+
+“Here are five approved slides. Keep the copy, numbers, and slide order. Show two design directions on the title, comparison, and decision slides. Then design the full deck.” [Five-slide example (Russian)](references/design-only-example.md).
+
+### Before and after
+
 In each pair, the original slide on the left has a running header, a slide number, and a footer. The PointNote revision on the right leaves the edges clear. The “Before” and “After” labels sit outside the slides.
 
-### Night bus: before and after
+#### Night bus: before and after
 
 ![Before: the decision slide is split into separate zones. After: a transit line connects the conditions.](assets/night-bus-before-after.jpg)
 
 Both versions present the same pilot. On the left, the oversized number, conditions, and takeaway compete for attention. On the right, the duration moves into the heading, while a transit line connects the route, departure time, and success measure. The opening slide uses the same visual device. [Three-slide sequence](assets/night-bus-a.jpg)
 
-### School crossing
+#### School crossing
 
 ![Before: three text cards. After: a diagram shows where the fence blocks the view of the crossing.](assets/school-crossing-before-after.jpg)
 
 The diagram shows where the fence interrupts the sightline. It makes clear what to check on site after moving the fence.
 
-### Queue before a screening
+#### Queue before a screening
 
 ![Before: two cards list finish times. After: two bars on the same timeline show the deadline.](assets/venue-queue-before-after.jpg)
 
 The deadline is visible on the shared timeline. In the example calculation, one check-in desk finishes five minutes after the screening starts. Two desks finish five minutes before it starts.
 
-### Sauce label
+#### Sauce label
 
 ![Before: label requirements listed as text. After: two mockups side by side show the new reading order.](assets/sauce-label-before-after.jpg)
 
