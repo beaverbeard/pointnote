@@ -6,6 +6,8 @@
 
 PointNote is an AI agent skill for presentations. It helps shape a story from a brief, redesign existing slides from a visual reference, and prepare speaker notes. Its built-in, Megatext-inspired editing pass helps write specific headlines and captions, preserve facts, and decide what belongs on the slide or in the talk. PointNote draws on the course *The Art of Presenting Ideas*.
 
+> **Need help writing your presentation?** Try [Megatext](https://github.com/beaverbeard/megatext), a skill for Russian-language writing and editing. Give it notes, a draft, or a sample of your voice. It helps draft the talk, polish the copy, and check facts. PointNote then turns that material into slides.
+
 ## What you can ask for
 
 | Task | What you get |
