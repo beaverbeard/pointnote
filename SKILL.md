@@ -23,7 +23,7 @@ description: "Создавай и перерабатывай презентац�
 | Задача | Справочник |
 |---|---|
 | Фактура, исходная ситуация, аргумент, переходы и финал | [Цель и сюжет](references/story.md) |
-| Визуальная идея, референсы и отрисованные пробы | [Арт-дирекция](references/art-direction.md), [пример выбора](references/design-example.md) |
+| Визуальная идея, референсы и отрисованные пробы | [Арт-дирекция](references/art-direction.md), [пример выбора](references/design-example.md), [выбор эффекта](references/visual-effects.md) |
 | Разные способы сборки и проверка типовой графики | [Сборка дизайна](references/design-production.md), [визуальный разбор](references/visual-critique.md) |
 | Поля, оси, интервалы и внутренняя отбивка | [Отдельная проверка отступов](references/spacing-audit.md) |
 | Сетка, иерархия, интервалы и порядок чтения | [Композиция](references/composition.md), [учебные макеты](references/visual-cases.md) |
