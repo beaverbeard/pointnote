@@ -1,0 +1,24 @@
+{
+  "commit": "f7ae2b28cb10203b385cdcb5910e386db3af1647",
+  "files": {
+    "LICENSE": "33723bc880055f737eb6fd8ef91dec70ae9e0f9460114835a3af64241a557b9d",
+    "guide.md": "904a06ade6b76fb787cefcf2c0ecd2128d29058825407e25f1b1a35e583dfefc",
+    "references/cards.jsonl": "b65a67227b9b6dcfa4a6c6a71ccd6d222ef47e425a1c37ae8698f7bd60013f1f",
+    "references/data.md": "ccf7c39cfd12d234f6e2317a8a380b3f40710a57b8d811ea55324d23c0a494eb",
+    "references/english.md": "f663fdbc35df3163dd682e11453cd9441cfb393d545ef91a24e29ea24197d313",
+    "references/evidence.md": "f88ad53c0b2c49656e77f5b6239d9bb9b34969cfe55e0417af8b625217c59e1a",
+    "references/examples.md": "9b0a880f339018b26f22673369010cf2ab4d42106c49640ef48b68f93b1d6249",
+    "references/review.md": "adf2da24254206ba11be97ffddc0254149c06ce39ba3e5be76b16205242613ae",
+    "references/scene.md": "c8d24304d3ab5ad7ef7959aebf5c53ded2925e2d59690028de74b341611045bd",
+    "references/series.md": "b15ba52f8d0c9415c1b6d84050576a64f9d295fff217dad0439f54e4ac93a5c7",
+    "references/slides.md": "f85b396d4e807506ed2342a0cc1142296569334c80aa09ce5ffcd4f68ed8f2db",
+    "references/style.md": "5a13360b25cf78b128196f4ee05af2dc7e73deeb3e33c6154f7dc0c4c74b64fc",
+    "references/tools.md": "e3a48b18234a4a38dca8d3ac2666b237d6edde1171562f6c3fb8aec1482b663f",
+    "references/type.md": "2a7b3e19e8b6f2b47938e5d823a8ac0bd04ca403b33e32c6d016154d3cc0f9af",
+    "references/ui.md": "a06972ef277d7f42c23e2764d5c2195156f855b4146eba19220eb6ec1dff74f9",
+    "scripts/compare.py": "889cb990caf85874ad94c8f9f044ced28013c740c47956c65107aa885d4dc956",
+    "scripts/lookup.py": "ab6f502471e6007be5b66a4b62456c6fef1fa284bd262c6a50a3d9764a5e89c9",
+    "scripts/probe.js": "baf961884b7a2979a876c84363ca3173e60832007fc2ff5dff66f03628412bb5"
+  },
+  "repository": "https://github.com/beaverbeard/sloposkop.git"
+}

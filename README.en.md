@@ -8,6 +8,13 @@ PointNote is an AI agent skill for presentations. It helps shape a story from a 
 
 > **Need help writing your presentation?** Try [Megatext](https://github.com/beaverbeard/megatext), a skill for Russian-language writing and editing. Give it notes, a draft, or a sample of your voice. It helps draft the talk, polish the copy, and check facts. PointNote then turns that material into slides.
 
+**[Sloposkop](https://github.com/beaverbeard/sloposkop) comes with PointNote.** No second installation is needed. It checks draft slides and the final export for problems such as a proposal buried in identical tiles, a chart that exaggerates growth or a caveat lost in the exported deck. For existing slides, try either mode.
+
+- **Detect** — “Show me where the layout obscures the conclusion. Leave the file untouched.”
+- **Fix** — “Clean up visual AI slop. Keep the approved copy, numbers and brand colors. Check the export and show what changed.”
+
+[English field guide](references/sloposkop/references/english.md) · [Before and after](https://beaverbeard.github.io/sloposkop/en.html#n6) · [Updates](tools/README.md)
+
 ## What you can ask for
 
 | Task | What you get |

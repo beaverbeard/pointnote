@@ -1,7 +1,7 @@
 ---
 name: pointnote
 license: MIT
-description: "Создавай и перерабатывай презентации, оформляй слайды по утверждённому тексту и визуальным референсам, разбирай готовые материалы и готовь выступления. Связывай сюжет, визуальную идею, данные и речь. Редактируй экранный текст и проверяй итоговый экспорт по стоплисту. An AI agent skill for creating, redesigning from approved content and visual references, reviewing, and rehearsing presentations. Develop a visual direction, test it on real slides, and catch visual clichés, misleading graphics, and export issues."
+description: "Создавай и перерабатывай презентации, оформляй слайды по утверждённому тексту и визуальным референсам, разбирай готовые материалы и готовь выступления. Связывай сюжет, визуальную идею, данные и речь. Редактируй экранный текст, находи и убирай визуальный нейрослоп в презентациях встроенным Слопоскопом, проверяй экспорт. An AI agent skill for creating, redesigning from approved content and visual references, reviewing, and rehearsing presentations. Develop a visual direction, test it on real slides, and detect and fix visual AI slop, misleading graphics, and export issues."
 ---
 # PointNote
 
@@ -10,6 +10,10 @@ description: "Создавай и перерабатывай презентац�
 Работай от задачи аудитории к смыслу каждого слайда, затем к оформлению и проверке показа. Методика основана на курсе «Искусство презентации идей». Иллюстрации и сквозной кейс подготовлены как самостоятельные учебные примеры.
 
 При создании или порученной правке текста применяй встроенную [редактуру слайдов](references/slide-copy.md) на основе Мегатекста. Сверяй заголовки, подписи, числа и оговорки с материалом. Отдельно решай, что должно быть на экране и что сказать голосом. Для глубокой работы с русским текстом можно подключить [Мегатекст](https://github.com/beaverbeard/megatext).
+
+Для создания, оформления, разбора и правки слайдов используй [встроенный Слопоскоп](references/visual-review.md). Применяй его на пробе и при проверке итогового рендера. По просьбе «проверь» сохрани исходник, по просьбе «исправь» сделай минимальную правку и сверь результат. Отдельная установка не нужна. Для задачи только по речи или тексту визуальный проход пропусти.
+
+For slide design and review, use the [embedded Sloposkop](references/visual-review.md) and its [English checks](references/sloposkop/references/english.md). Review only unless asked to edit. Correct defects in your own new drafts before delivery. Resolve the embedded guide’s script paths from `references/sloposkop/`.
 
 ## Выбери режим
 
