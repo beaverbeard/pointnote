@@ -1,0 +1,70 @@
+name: Sync Sloposkop
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sloposkop.yml'
+      - 'tools/**'
+      - 'SKILL.md'
+      - 'references/**'
+
+permissions:
+  contents: read
+concurrency:
+  group: pointnote-sloposkop
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      revision: ${{ steps.snapshot.outputs.revision }}
+      digest: ${{ steps.snapshot.outputs.digest }}
+      publish: ${{ steps.snapshot.outputs.publish }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - id: snapshot
+        run: |
+          set -euo pipefail
+          python3 tools/sloposkop.py sync
+          python3 tools/sloposkop.py build
+          echo "revision=$(jq -r .commit references/sloposkop/source.json)" >> "$GITHUB_OUTPUT"
+          echo "digest=$(cut -d' ' -f1 dist/SHA256SUMS)" >> "$GITHUB_OUTPUT"
+          if ! git diff --quiet -- references/sloposkop/source.json || git log -1 --format=%s | grep -Eq '^Sync Sloposkop for v[0-9]+\.[0-9]+\.[0-9]+$'; then
+            echo "publish=yes" >> "$GITHUB_OUTPUT"
+          fi
+      - run: python3 tools/smoke.py dist/pointnote.zip
+      - run: node --check references/sloposkop/scripts/probe.js
+
+  publish:
+    needs: verify
+    if: needs.verify.outputs.publish == 'yes' && github.event_name != 'push'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      # Rebuild from the exact tested commit. Never run imported code in this job.
+      - env:
+          REVISION: ${{ needs.verify.outputs.revision }}
+          DIGEST: ${{ needs.verify.outputs.digest }}
+        run: |
+          set -euo pipefail
+          python3 tools/sloposkop.py sync --revision "$REVISION"
+          python3 tools/sloposkop.py build
+          test "$(cut -d' ' -f1 dist/SHA256SUMS)" = "$DIGEST"
+      - name: Publish new runtime or finish an interrupted release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash tools/release-sync.sh
