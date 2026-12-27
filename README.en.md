@@ -7,11 +7,11 @@
   <img src="docs/brand/pointnote-light.png" alt="PointNote. Two overlapping slides and the skill name." width="1280">
 </picture>
 
-PointNote is an AI agent skill for presentations. It helps shape a story from a brief, redesign existing slides from a visual reference, and prepare speaker notes. Its built-in, Megatext-inspired editing pass helps write specific headlines and captions, preserve facts, and decide what belongs on the slide or in the talk. PointNote draws on the course *The Art of Presenting Ideas*.
+**PointNote is an AI agent skill for making presentations.** It helps turn a brief into a story, build slides, redesign an existing deck from a visual reference, and prepare a talk. It draws on the course *The Art of Presenting Ideas*.
 
-> **Need help writing your presentation?** Try [Megatext](https://github.com/beaverbeard/megatext), a skill for Russian-language writing and editing. Give it notes, a draft, or a sample of your voice. It helps draft the talk, polish the copy, and check facts. PointNote then turns that material into slides.
+**PointNote includes a slide copy editing pass from Megatext.** It helps write specific headlines and captions, cut repetition, preserve facts, and decide what belongs on the slide or in the talk. For help writing Russian-language posts, emails, or articles, [install Megatext separately](https://github.com/beaverbeard/megatext).
 
-**[Sloposkop](https://github.com/beaverbeard/sloposkop) comes with PointNote.** No second installation is needed. It checks draft slides and the final export for problems such as a proposal buried in identical tiles, a chart that exaggerates growth or a caveat lost in the exported deck. For existing slides, try either mode.
+**PointNote includes Sloposkop.** It checks draft slides and the final export for visual AI slop. It flags conclusions buried in identical tiles, charts that exaggerate growth, and caveats lost in export. To review websites, interfaces, illustrations, and other visual work, [install Sloposkop separately](https://github.com/beaverbeard/sloposkop).
 
 - **Detect** — “Show me where the layout obscures the conclusion. Leave the file untouched.”
 - **Fix** — “Clean up visual AI slop. Keep the approved copy, numbers and brand colors. Check the export and show what changed.”
