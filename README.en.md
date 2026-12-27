@@ -2,7 +2,10 @@
 
 [Русский](README.md) · English
 
-![PointNote wordmark next to two overlapping slide cards](assets/pointnote-cover.jpg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/brand/pointnote-dark.png">
+  <img src="docs/brand/pointnote-light.png" alt="PointNote. Two overlapping slides and the skill name." width="1280">
+</picture>
 
 PointNote is an AI agent skill for presentations. It helps shape a story from a brief, redesign existing slides from a visual reference, and prepare speaker notes. Its built-in, Megatext-inspired editing pass helps write specific headlines and captions, preserve facts, and decide what belongs on the slide or in the talk. PointNote draws on the course *The Art of Presenting Ideas*.
 
