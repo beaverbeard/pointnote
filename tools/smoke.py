@@ -48,4 +48,15 @@ with tempfile.TemporaryDirectory() as d:
         assert len(diff) == 1 and "42%" in str(diff[0]["before"]) and "24%" in str(diff[0]["after"])
         if ext == "pptx":
             assert diff[0]["where"].startswith("1/")
+    contrast = pt / "references/scripts/contrast.py"
+    for foreground, expected in (("#000000", "pass"), ("#767676", "pass"), ("#777777", "fail")):
+        result = subprocess.check_output(
+            [sys.executable, "-IB", str(contrast), foreground, "#FFFFFF"], cwd=work, text=True, timeout=30
+        )
+        assert f"normal text (4.5:1): {expected}" in result
+    bad_color = subprocess.run(
+        [sys.executable, "-IB", str(contrast), "#FFFF", "#FFFFFF"], cwd=work, capture_output=True, timeout=30
+    )
+    assert bad_color.returncode == 2
+
     print(f"One skill; {len(codes)} lookups; PPTX and SVG change and control passed")

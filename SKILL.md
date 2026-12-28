@@ -29,6 +29,8 @@ For slide design and review, use the [embedded Sloposkop](references/visual-revi
 | Фактура, исходная ситуация, аргумент, переходы и финал | [Цель и сюжет](references/story.md) |
 | Визуальная идея, референсы и отрисованные пробы | [Арт-дирекция](references/art-direction.md), [пример выбора](references/design-example.md), [выбор эффекта](references/visual-effects.md) |
 | Разные способы сборки и проверка типовой графики | [Сборка дизайна](references/design-production.md), [визуальный разбор](references/visual-critique.md) |
+| Сочетаемость цветов, контраст и трендовые палитры | [Палитра](references/color.md) |
+| Порядок чтения, переходы и навигация | [Презентация как интерфейс](references/presentation-interface.md) |
 | Поля, оси, интервалы и внутренняя отбивка | [Отдельная проверка отступов](references/spacing-audit.md) |
 | Сетка, иерархия, интервалы и порядок чтения | [Композиция](references/composition.md), [учебные макеты](references/visual-cases.md) |
 | Больше содержательного текста, облегчение плотного слайда или версия для чтения | [Плотность текста](references/density.md) |

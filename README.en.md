@@ -43,6 +43,8 @@ You can also ask for a dedicated [spacing and alignment review (Russian)](refere
 
 Slides are built without running headers, footers, slide numbers, or decorative edge bands by default. Ask for these elements if you want them.
 
+PointNote can [develop and check color palettes](references/color.md), including options informed by current trends, and [review reading order and navigation](references/presentation-interface.md) for slide decks. The detailed guides are in Russian.
+
 ## Examples
 
 ### One deck, three references
