@@ -2,9 +2,9 @@
 
 PointNote включает [рабочие модули Слопоскопа](../references/sloposkop/guide.md) и [сценарий их применения](../references/visual-review.md). Запуск на презентации не требует сети. Обновляется репозиторий и установочный архив. Для обновления своей установки скачайте свежий `pointnote.zip` из [Releases](https://github.com/beaverbeard/pointnote/releases) и замените папку скилла. Сохраните собственные правки отдельно.
 
-[GitHub Actions](https://github.com/beaverbeard/pointnote/actions/workflows/sloposkop.yml) сверяет основную ветку [beaverbeard/sloposkop](https://github.com/beaverbeard/sloposkop) каждые шесть часов и по команде Run workflow. Запуски по расписанию могут задерживаться. При изменении встроенной части проверяется архив и выпускается очередная предварительная версия PointNote. Изменения витрины и обложек не вызывают выпуск. Старые архивы остаются на месте.
+Когда меняется исходный Слопоскоп, обновление PointNote рассматривается по закреплённому коммиту. После подтверждения обнови встроенную копию, проверь ZIP и опубликуй релиз. [GitHub Actions](https://github.com/beaverbeard/pointnote/actions/workflows/sloposkop.yml) проверяет изменения в репозитории и поддерживает ручной запуск. Перед запуском, который может публиковать, сверяй текущую ветку Слопоскопа с согласованным коммитом. Самый прямой способ воспроизвести согласованный пакет — локальная синхронизация по SHA.
 
-PointNote ships with the whole visual review runtime. It works offline. A scheduled check every six hours and manual workflow runs bring updates from Sloposkop main into new PointNote pre-releases. Replace the installed PointNote folder with the newest ZIP from Releases. Keep a separate copy of any local customizations.
+PointNote ships with the visual review runtime and works offline. Upstream updates are reviewed and published from an approved commit. Replace the installed PointNote folder with the newest ZIP from Releases. Keep a separate copy of any local customizations.
 
 ## Сборка для разработчиков
 

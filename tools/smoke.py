@@ -59,4 +59,22 @@ with tempfile.TemporaryDirectory() as d:
     )
     assert bad_color.returncode == 2
 
+    if (scripts / "find.py").is_file():
+        result = run("find.py", "B01-O005", "--base", "observation", "--limit", "1")
+        assert result["results"][0]["record"]["id"] == "B01-O005"
+        image = pt / "assets/spacing.png"
+        original = image.read_bytes()
+        notes = work / "notes.json"
+        notes.write_text(json.dumps([{
+            "box": [10, 25, 30, 12], "kind": "keep", "title": "Keep the caveat",
+            "why": "The limitation qualifies the conclusion.", "keep": "Source and period.",
+            "test": "Read both on the same slide."
+        }]))
+        markup = work / "review.html"
+        subprocess.run(
+            [sys.executable, "-IB", str(scripts / "mark.py"), str(image), str(notes), str(markup)],
+            cwd=work, timeout=30, check=True
+        )
+        assert image.read_bytes() == original
+        assert 'href="#n1"' in markup.read_text() and 'id="n1"' in markup.read_text()
     print(f"One skill; {len(codes)} lookups; PPTX and SVG change and control passed")

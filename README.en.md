@@ -13,8 +13,11 @@
 
 **PointNote includes Sloposkop.** It checks draft slides and the final export for visual AI slop. It flags conclusions buried in identical tiles, charts that exaggerate growth, and caveats lost in export. To review websites, interfaces, illustrations, and other visual work, [install Sloposkop separately](https://github.com/beaverbeard/sloposkop).
 
+- **Prevent** — “Before designing the slides, identify a likely generic choice, propose a visual direction, and say what to check on the first render.”
 - **Detect** — “Show me where the layout obscures the conclusion. Leave the file untouched.”
 - **Fix** — “Clean up visual AI slop. Keep the approved copy, numbers and brand colors. Check the export and show what changed.”
+
+PointNote can annotate a copy of the slide during review. When creating a deck, it can compare typefaces on real copy and check how illustrations and distinctive visual choices work across the sequence.
 
 [English field guide](references/sloposkop/references/english.md) · [Before and after](https://beaverbeard.github.io/sloposkop/en.html#n6) · [Updates](tools/README.md)
 
