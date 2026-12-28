@@ -139,6 +139,12 @@ You can start with the [worked example](references/worked-example.md). The detai
 
 [Skill instructions and reference guides](SKILL.md)
 
+## The riidaktor newsletter
+
+In riidaktor, our Russian-language newsletter, we explore how to write and edit with AI. Learn to give agents clearer briefs, retain your own voice, and check facts.
+
+[Subscribe to the newsletter →](https://redaktozavr.ru/rAIdactor?utm_source=skills)
+
 ## License
 
 The project is licensed under the [MIT License](LICENSE). See the [third-party notice](NOTICE.md) for photographs used in the examples.
