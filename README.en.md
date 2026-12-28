@@ -122,12 +122,14 @@ For deeper Russian-language editing, voice work, or a dedicated fact-check, you 
 ## Getting started
 
 1. Download `pointnote.zip` from [Releases](https://github.com/beaverbeard/pointnote/releases).
-2. Extract the `pointnote` folder into your personal skills directory. For BB, use `~/.bb/skills/pointnote`. For Codex, use `~/.codex/skills/pointnote`.
-3. Start a new conversation and mention PointNote in your request.
+2. Extract the `pointnote` folder into your personal skills directory. For BB, use `~/.bb/skills/pointnote`. For Codex, use `~/.codex/skills/pointnote`. To upgrade, replace the entire folder.
+3. Start a new conversation. In BB, type `/pointnote`, choose the skill from the suggestions, and add your brief. In Codex, invoke `$pointnote` in your request.
 
 **Create.** “Use PointNote to build an editable seven-slide deck from this brief for project leads. Show where we are now and what decision we need. Review the exported PDF.”
 
-**Review.** “Use PointNote to review this conference deck. Give me the slide number, what makes it hard to read from the back of the room, and what you'd change.”
+**Redesign from a reference.** “Use PointNote to redesign these four slides using the attached reference. Keep the approved copy, figures, and slide order. Deliver an editable PPTX and a PDF exported from it.” [See the same deck redesigned from three references](references/reference-design-example.md).
+
+**Review.** “Use PointNote to review this conference deck. Give me the slide number, what makes it hard to read from the back of the room, and what you'd change. Leave the source file untouched.”
 
 **Rehearse.** “Use PointNote to prepare notes for a seven-minute talk. Show me how to move between sections and what to cut if I run short on time.”
 
