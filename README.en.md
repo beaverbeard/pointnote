@@ -9,9 +9,9 @@
 
 **PointNote is an AI agent skill for making presentations.** It helps turn a brief into a story, build slides, redesign an existing deck from a visual reference, and prepare a talk. It draws on the course *The Art of Presenting Ideas*.
 
-**PointNote includes a slide copy editing pass from Megatext.** It helps write specific headlines and captions, cut repetition, preserve facts, and decide what belongs on the slide or in the talk. For help writing Russian-language posts, emails, or articles, [install Megatext separately](https://github.com/beaverbeard/megatext).
+**PointNote includes a slide copy editing pass from [Megatext](https://github.com/beaverbeard/megatext).** It helps write specific headlines and captions, cut repetition, preserve facts, and decide what belongs on the slide or in the talk. For help writing Russian-language posts, emails, or articles, install Megatext separately.
 
-**PointNote includes Sloposkop.** It checks draft slides and the final export for visual AI slop. It flags conclusions buried in identical tiles, charts that exaggerate growth, and caveats lost in export. To review websites, interfaces, illustrations, and other visual work, [install Sloposkop separately](https://github.com/beaverbeard/sloposkop).
+**PointNote includes [Sloposkop](https://github.com/beaverbeard/sloposkop).** It checks draft slides and the final export for visual AI slop. It flags conclusions buried in identical tiles, charts that exaggerate growth, and caveats lost in export. To review websites, interfaces, illustrations, and other visual work, install Sloposkop separately.
 
 - **Prevent** — “Before designing the slides, identify a likely generic choice, propose a visual direction, and say what to check on the first render.”
 - **Detect** — “Show me where the layout obscures the conclusion. Leave the file untouched.”
@@ -115,9 +115,9 @@ The mockups show what catches the eye first. In the revised label, the product n
 
 ## Slide copy and speaker notes
 
-PointNote now includes a [slide copy editing pass inspired by Megatext (Russian)](references/slide-copy.md). It helps write specific headlines, cut repetition, decide what belongs on screen or in speaker notes, and preserve numbers, sources, and caveats.
+PointNote now includes a [slide copy editing pass (Russian)](references/slide-copy.md) inspired by Megatext. It helps write specific headlines, cut repetition, decide what belongs on screen or in speaker notes, and preserve numbers, sources, and caveats.
 
-For deeper Russian-language editing, voice work, or a dedicated fact-check, you can also use [Megatext](https://github.com/beaverbeard/megatext). PointNote handles the basic slide copy pass on its own.
+For deeper Russian-language editing, voice work, or a dedicated fact-check, you can also use Megatext. PointNote handles the basic slide copy pass on its own.
 
 ## Getting started
 
