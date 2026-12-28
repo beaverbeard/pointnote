@@ -47,6 +47,22 @@ PointNote can [develop and check color palettes](references/color.md), including
 
 ## Examples
 
+### Three palettes for the same deck
+
+The same night bus slides in three palettes. Left to right: night transit signage, cool blue and wasabi inspired by Pinterest Palette, and purple and red inspired by Royalberry.
+
+![The night bus title, chart, and decision slides in three color palettes. The slide text is in Russian.](assets/night-bus-palettes.jpg)
+
+The first wasabi green had **2.97:1** contrast on the blue background. Darkening the green brought it to **6.04:1**. The chart keeps direct labels on the bars in every version. [Palettes, contrast measurements, and sources (Russian)](references/color.md#пример-на-ночном-автобусе).
+
+### One slide for a talk and a handout
+
+During the talk, the speaker explains why the late service is proposed and how the pilot will be evaluated. The PDF handout puts the success measure, data and caveat on the slide for people reading on their own.
+
+![A slide for a talk on the left. The handout version adds the pilot's success measure and data caveat on the right. The slide text is in Russian.](docs/examples/reading-modes-example.jpg)
+
+[Reading order, transitions, and navigation (Russian)](references/presentation-interface.md).
+
 ### One deck, three references
 
 We started with a plain four-slide presentation about Rodion Skryabin. After approving the content, we gave PointNote three visual references and asked for a separate treatment based on each one.
