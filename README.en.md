@@ -119,6 +119,16 @@ PointNote now includes a [slide copy editing pass (Russian)](references/slide-co
 
 For deeper Russian-language editing, voice work, or a dedicated fact-check, you can also use Megatext. PointNote handles the basic slide copy pass on its own.
 
+## A social media carousel
+
+PointNote also supports carousel cards for social media posts. [Carousel mode (Russian)](references/carousel.md)
+
+> Use PointNote to turn this material into an Instagram carousel. Show a concrete example on the second card, check legibility at phone size, and deliver PNGs in order. Preserve the figures and caveats.
+
+![Six cards about how the starting point of a chart axis changes the perceived increase from 100 to 104. Card text is in Russian.](docs/examples/carousel-scale.jpg)
+
+[Brief, storyboard, and caption (Russian)](references/carousel-example.md) · [Platform formats and sources (Russian)](references/carousel-sources.md)
+
 ## Getting started
 
 1. Download `pointnote.zip` from [Releases](https://github.com/beaverbeard/pointnote/releases).
@@ -146,16 +156,6 @@ You can start with the [worked example](references/worked-example.md). The detai
 In riidaktor, our Russian-language newsletter, we explore how to write and edit with AI. Learn to give agents clearer briefs, retain your own voice, and check facts.
 
 [Subscribe to the newsletter →](https://redaktozavr.ru/rAIdactor?utm_source=skills)
-
-## A social media carousel
-
-PointNote also supports carousel cards for social media posts. [Carousel mode (Russian)](references/carousel.md)
-
-> Use PointNote to turn this material into an Instagram carousel. Show a concrete example on the second card, check legibility at phone size, and deliver PNGs in order. Preserve the figures and caveats.
-
-![Six cards about how the starting point of a chart axis changes the perceived increase from 100 to 104. Card text is in Russian.](docs/examples/carousel-scale.jpg)
-
-[Brief, storyboard, and caption (Russian)](references/carousel-example.md) · [Platform formats and sources (Russian)](references/carousel-sources.md)
 
 ## License
 
