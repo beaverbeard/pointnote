@@ -29,6 +29,7 @@ PointNote can annotate a copy of the slide during review. When creating a deck, 
 | Review or revise an existing deck | Feedback tied to specific slides, with an explanation and a practical fix. Ask for revisions to get an updated file. |
 | Design slides from approved content | Visual prototypes and a redesigned deck that preserves approved copy, data, and slide order. [Design-only mode (Russian)](references/design-only.md) |
 | Prepare a talk | Speaker notes, transitions, estimated timing, and questions for rehearsal. |
+| Create a social media carousel | A sequence of cards with a shared visual direction, checked at phone size and exported in order. [Carousel mode (Russian)](references/carousel.md) |
 
 ## How PointNote approaches design
 
@@ -49,6 +50,14 @@ Slides are built without running headers, footers, slide numbers, or decorative 
 PointNote can [develop and check color palettes](references/color.md), including options informed by current trends, and [review reading order and navigation](references/presentation-interface.md) for slide decks. The detailed guides are in Russian.
 
 ## Examples
+
+### A social media carousel
+
+> Use PointNote to turn this material into an Instagram carousel. Show a concrete example on the second card, check legibility at phone size, and deliver PNGs in order. Preserve the figures and caveats.
+
+![Six cards about how the starting point of a chart axis changes the perceived increase from 100 to 104. Card text is in Russian.](docs/examples/carousel-scale.jpg)
+
+[Brief, storyboard, and caption (Russian)](references/carousel-example.md) · [Platform formats and sources (Russian)](references/carousel-sources.md)
 
 ### Three palettes for the same deck
 
